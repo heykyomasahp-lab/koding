@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Login System</title>
+    <style>
+        /* CSS: PENGATUR TAMPILAN */
+        body { font-family: sans-serif; background:blue; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        
+        /*CSS: PENGATUR TAMPILAN fhoto*/
+  
+        body {
+    background-image: url('iyan.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+
+        .login-card { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); width: 300px; text-align: center; }
+        input { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 8px; box-sizing: border-box; }
+        button { width: 100%; padding: 12px; background: #007bff; color: white; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+<div class="login-card">
+    <h2>DAFTAR AKUN</h2>
+    
+    <input type="text" id="regUser" placeholder="Buat Username">
+    <input type="password" id="regPass" placeholder="Buat Password">
+    
+    <button onclick="simpanAkun()">Daftar Sekarang</button>
+    
+    <div style="margin-top: 10px;">
+        <a href="index.html" style="font-size: 12px; color: blue;">Sudah punya akun? Login</a>
+    </div>
+</div>
+
+<script>
+    function simpanAkun() {
+        const user = document.getElementById('regUser').value;
+        const pass = document.getElementById('regPass').value;
+
+        if (user == "" || pass == "") {
+            alert("Isi dulu bro, jangan dikosongin!");
+            return;
+        }
+
+        // Simpan ke memori HP (localStorage)
+        localStorage.setItem('usernameSimpanan', user);
+        localStorage.setItem('passwordSimpanan', pass);
+
+        alert("Akun berhasil dibuat! Silakan login.");
+        window.location.href = "index.html"; // Balik ke halaman login
+    }
+    </script>
+
+</body>
+</html>

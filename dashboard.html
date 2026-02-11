@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Dashboard Inventaris</title>
+    <style>
+        /* CSS: TATA LETAK MENU */
+        body { font-family: sans-serif; margin: 0; background: #f8f9fa; }
+        
+        body {
+    background-image: url('iyan.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+        
+        header { background: #333; color: white; padding: 5px; display: flex; justify-content: space-between; align-items: center; }
+        
+        nav { background: #444; padding: 10px; text-align: center; }
+        nav a { color: white; text-decoration: none; gap: 0 15px; font-size: 10px; }
+        .content { padding: 20px; }
+        
+        .stats-box { background: white; padding: 10px; border-radius: 10px; border-left: 5px solid #007bff; }
+        
+    </style>
+</head>
+<body>
+
+    <header>
+        <span>SISTEM INVENTARIS</span>
+    </header>
+
+    <nav>
+        <a href="dashboard.html" style="background:red; color:white; border:none; padding:5px 5px; border-radius:2px;"><b>HOME</b></a>
+        
+        <a href="peminjam.html" style="background:red; color:white; border:none; padding:5px 5px; border-radius:2px;"><b>PEMINJAM</b></a>
+          
+        <a href="pengembali.html" style="background:red; color:white; border:none; padding:5px 7px; border-radius:2px;"><b>PENGEMBALI</b></a>
+        
+        <a href="barang.html" style="background:red; color:white; border:none; padding:5px 5px; border-radius:2px;"><b>DAFTAR BARANG</b></a>
+      
+      <a href="histori.html" style="background:red; color:white; border:none; padding:5px 5px; border-radius:2px;"><b>HISTORY</b></a>
+      
+        <a href="index.html" style="background:red; color:white; border:none; padding:5px 5px; border-radius:1px;"><b>LOGOUT</b></a>
+        
+    </nav>
+    
+    <div class="content">
+        <div class="stats-box">
+            <h1>Selamat Datang, Admin!</h1>
+            <p>Database saat ini menggunakan <b>LocalStorage</b> (Penyimpanan Internal Browser HP).</p>
+            <hr>
+            <p>Pilih menu <b>peminjaman</b> untuk mulai mencatat barang.</p>
+        </div>
+    </div>
+
+</body>
+</html>

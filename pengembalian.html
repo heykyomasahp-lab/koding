@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Peminjaman</title>
+    
+    <style>
+        /* Taruh CSS lu di sini biar tampilan cakep */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            
+        }
+            /* Kalau mau pakai background foto Iyan lagi, panggil di sini */
+        body {
+            background-image: url('iyan.jpg');
+            background-size: cover;
+            background-position:center;
+            
+        }
+        
+        .container {
+            /* Area utama buat form peminjaman */
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Form Peminjaman</h1>
+        <hr>
+
+        <button onclick="prosesPinjam()">Pinjam Sekarang</button>
+        
+        <br><br>
+        <a href="dashboard.html">Kembali ke Dashboard</a>
+    </div>
+
+    <script>
+        // Taruh logika JavaScript lu di sini
+        function prosesPinjam() {
+            alert("Data sedang diproses...");
+        }
+    </script>
+
+</body>
+</html>

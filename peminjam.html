@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Peminjaman</title>
+    
+    <style>
+        /* Taruh CSS lu di sini biar tampilan cakep */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 50px;
+            
+        }
+            /* Kalau mau pakai background foto Iyan lagi, panggil di sini */
+        body {
+            background-image: url('iyan.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+            
+        }
+        
+        .container {
+            /* Area utama buat form peminjaman */
+            max-width: 700px;
+            margin: auto;
+            background:transparan;
+            padding: 50px 50px;
+            border-radius: 20px;
+            min-height: 500px;
+            
+            .form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px; /* Jarak antar baris 
+    */
+    color:white;
+}
+.form-group label {
+    flex: 1; /* Kasih ruang buat teks di kiri */
+    font-weight: bold;
+    color: white;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.form-group input, .form-group select {
+    flex: 2; /* Kolom input lebih lebar di kanan */
+    
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+        }
+    </style>
+</head>
+<body>
+    <<div class="container" style="color: white";>
+    <h1>Form Peminjaman</h1>
+    <hr><br>
+
+    <div class="form-group">
+        <label>Nama Peminjam</label>
+        <input type="text" id="nama" placeholder="Nama peminjam">
+    </div>
+
+    <div class="form-group">
+        <label>Kode Barang</label>
+        <input type="text" id="kode" placeholder="kode_barang">
+    </div>
+    
+    <div class="form-group">
+        <label>Jumlah Peminjam</label>
+        <input type="text" id="nama" placeholder="jumlah peminjam">
+    </div>
+    
+    <div class="form-group">
+        <label>stok</label>
+        <input type="text" id="nama" placeholder="stok barang">
+    </div>
+    
+    <div class="form-group">
+        <label>Tanggal Pinjam</label>
+        <input type="date" id="tgl">
+    </div>
+
+    <br>
+    <button onclick="prosesPinjam()" style="width: 100%; padding: 12px; background: blue; color: white; border: none; border-radius: 8px; cursor: pointer;">
+        selesai
+    </button>
+    
+    <div style="text-align: center; margin-top: 20px;">
+        <a href="dashboard.html" style="text-decoration: none; color: gray; font-size: 14px; color: white">Kembali ke Home</a>
+    </div>
+</div>
+
+    <script>
+        // Taruh logika JavaScript lu di sini
+        function prosesPinjam() {
+            alert("Data sedang diproses...");
+        }
+    </script>
+</body>
+</html>
